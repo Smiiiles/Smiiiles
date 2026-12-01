@@ -20,5 +20,3 @@
 | --- | --- |
 | [kde-dotfiles](https://github.com/Smiiiles/kde-dotfiles) | KDE Plasma 6 rice for Fedora/Nobara with custom widgets |
 | [ark-inis](https://github.com/Smiiiles/ark-inis) | PvP BaseDeviceProfiles.ini files for ARK: Survival Evolved |
-
-Bug reports and pull requests are welcome on all of them. If something here saves you time, you can [buy me a coffee on Ko-fi](https://ko-fi.com/smiiles).
