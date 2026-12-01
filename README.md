@@ -1,4 +1,4 @@
-### Hi, I'm Smiles 👋
+### Smiles
 
 Swede running a homelab on Fedora and a KDE desktop on Nobara. Everything here is a side project I use myself every day, shared in case it's useful to you too.
 
