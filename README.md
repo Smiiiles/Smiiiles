@@ -1,3 +1,5 @@
+Discord: notsmiles
+
 **Homelab**
 
 | Project | What it does |
